@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Profile - Trần Thị Thuỳ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1);
+    color: white;
+}
+
+/* nền animation */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.2) 10%, transparent 10%);
+    background-size: 50px 50px;
+    animation: moveBg 20s linear infinite;
+}
+
+@keyframes moveBg {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(-200px,-200px); }
+}
+
+/* card */
+.container {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* header */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.name {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.class {
+    opacity: 0.8;
+}
+
+/* icon vòng tròn */
+.icon-circle {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff758c, #ffb199);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    box-shadow: 0 0 25px #ff758c;
+}
+
+/* section */
+.section {
+    margin-top: 25px;
+}
+
+.section h2 {
+    border-left: 5px solid white;
+    padding-left: 10px;
+}
+
+/* tag */
+.tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.3);
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.tag:hover {
+    background: #ff758c;
+    transform: scale(1.1);
+}
+
+/* box highlight */
+.box {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+/* glow text */
+.glow {
+    color: #fff;
+    text-shadow: 0 0 10px #ff758c, 0 0 20px #ff758c;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="icon-circle">👩</div>
+        <div class="name glow">Trần Thị Thuỳ</div>
+        <div class="class">Lớp: 12C1</div>
+    </div>
+
+    <!-- ĐỊNH HƯỚNG -->
+    <div class="section">
+        <h2>🎯 Định hướng tương lai</h2>
+        <div class="box">
+            Ngành: Quản trị kinh doanh <br>
+            Trường: UEL
+        </div>
+    </div>
+
+    <!-- MỤC TIÊU -->
+    <div class="section">
+        <h2>🚀 Mục tiêu</h2>
+        <div class="box">
+            Đỗ đại học và đậu tốt nghiệp
+        </div>
+    </div>
+
+    <!-- SỞ THÍCH -->
+    <div class="section">
+        <h2>💖 Sở thích</h2>
+        <div class="tag">🎬 Xem phim</div>
+        <div class="tag">🎧 Nghe nhạc</div>
+        <div class="tag">✈️ Du lịch</div>
+    </div>
+
+    <!-- KỸ NĂNG -->
+    <div class="section">
+        <h2>🔥 Kỹ năng</h2>
+        <div class="tag">🎨 Chỉnh sửa ảnh</div>
+    </div>
+
+</div>
+
+</body>
+</html>
